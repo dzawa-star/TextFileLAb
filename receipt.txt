@@ -1,0 +1,12 @@
+QuickCart Receipt
+-------------------
+Milk - Php 80.00
+Bread - Php 65.00
+Eggs - Php 120.00
+Coffee - Php 150.00
+Chocolate - Php 199.75
+Rice - Php 52.30
+-------------------
+Subtotal: Php 667.05
+Discount applied: Php 33.35
+Total after discount: Php 633.70
